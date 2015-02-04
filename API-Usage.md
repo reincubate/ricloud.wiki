@@ -1,5 +1,3 @@
-# API Usage
-
 > This document is currently being updated!
 
 ## Authentication
